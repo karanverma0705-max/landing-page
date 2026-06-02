@@ -1,0 +1,22 @@
+    *{                   
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+}
+header{
+    background: linear-gradient(to right ,red,white);
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+}
+nav{
+    display: flex;
+    gap: 2rem;
+}
+ auth{
+    display: flex;
+    gap: 2rem;
+}
